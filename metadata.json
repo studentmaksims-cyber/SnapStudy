@@ -1,0 +1,8 @@
+{
+  "name": "StudySnap",
+  "description": "An AI-powered study companion that transforms notes into learning packs, provides visual aids, and offers a smart chat tutor.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
