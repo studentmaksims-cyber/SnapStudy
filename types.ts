@@ -1,8 +1,13 @@
 export enum GradeLevel {
-  Elementary = "Elementary School",
-  Middle = "Middle School",
-  High = "High School",
-  College = "College/University"
+  Year1 = "Year 1",
+  Year2 = "Year 2",
+  Year3 = "Year 3",
+  Year4 = "Year 4",
+  Year5 = "Year 5",
+  Year6 = "Year 6",
+  Year7 = "Year 7",
+  Year8 = "Year 8",
+  Year9 = "Year 9"
 }
 
 export interface PracticeProblem {
